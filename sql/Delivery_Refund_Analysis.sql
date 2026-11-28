@@ -1,6 +1,4 @@
 -- Quick-Commerce Delivery & Refund Analysis
--- Table: orders (one row per order). Standard SQL; minor syntax changes may be needed per DBMS.
--- NOTE: written to match the CSV columns; not executed against a database in this session.
 
 CREATE TABLE orders (
     order_id          VARCHAR(12) PRIMARY KEY,

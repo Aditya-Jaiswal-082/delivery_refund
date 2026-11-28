@@ -90,7 +90,6 @@ python src/analysis.py                      # from the project root
 # or open the notebook (run it from the notebooks/ folder):
 cd notebooks && jupyter notebook Delivery_Refund_Analysis.ipynb
 ```
-The SQL file creates an `orders` table and contains queries only; load the CSV into your database first. It was written to match the CSV columns but was not executed against a database.
 
 ## 10. Limitations
 No usable timestamp; rule-derived flags; templated feedback; unusually high refund rate; no cost, margin or customer-segment data. Findings describe this dataset only.
