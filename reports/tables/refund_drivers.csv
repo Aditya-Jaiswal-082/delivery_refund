@@ -1,0 +1,7 @@
+customer_feedback,refund_orders,refunded_value_inr,pct_of_refunds
+Wrong item delivered.,7738,4616704,0.16888190488661908
+Items missing from order.,7737,4601540,0.16886007987952595
+Delivery person was rude.,7643,4545211,0.166808529212772
+"Very late delivery, not happy.",7592,4436498,0.1656954538510225
+"Not fresh, disappointed.",7580,4459629,0.16543355376590496
+"Horrible experience, never ordering again.",7529,4474305,0.16432047840415548
